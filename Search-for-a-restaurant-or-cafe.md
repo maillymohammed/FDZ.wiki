@@ -11,6 +11,6 @@ You can also choose to search with text
 1. type the keyword of your search 
 2. The search result will appears  for you to choose some
 # Result
-''''''
+![image](FDZ SEARCH RESULT.jpg)
 # Example 
 * If you  search about an ice cream shop a multiple ice cream shop will appears in your interface 
